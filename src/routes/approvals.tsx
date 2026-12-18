@@ -29,12 +29,12 @@ import { cn } from "@/lib/utils";
 export const Route = createFileRoute("/approvals")({
   head: () => ({
     meta: [
-      { title: "Approvals | TravGenie" },
+      { title: "Approvals | BooyahGo" },
       {
         name: "description",
         content: "Review, approve or reject out-of-policy travel requests from your team.",
       },
-      { property: "og:title", content: "Approvals | TravGenie" },
+      { property: "og:title", content: "Approvals | BooyahGo" },
       { property: "og:description", content: "Review and act on corporate travel approval requests." },
     ],
   }),

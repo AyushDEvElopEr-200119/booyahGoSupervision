@@ -31,7 +31,7 @@ import { cn } from "@/lib/utils";
 export const Route = createFileRoute("/profile")({
   head: () => ({
     meta: [
-      { title: "My Profile | TravGenie — Corporate Business Travel" },
+      { title: "My Profile | BooyahGo — Corporate Business Travel" },
       {
         name: "description",
         content: "Manage your personal information, travel preferences, and account security.",

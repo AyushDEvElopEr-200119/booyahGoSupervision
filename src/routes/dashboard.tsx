@@ -71,13 +71,13 @@ export const Route = createFileRoute("/dashboard")({
   }),
   head: () => ({
     meta: [
-      { title: "Travel Dashboard | TravGenie" },
+      { title: "Travel Dashboard | BooyahGo" },
       {
         name: "description",
         content:
           "Corporate travel dashboard: flight and hotel bookings, spend trends, policy compliance, approvals and upcoming trips.",
       },
-      { property: "og:title", content: "Travel Dashboard | TravGenie" },
+      { property: "og:title", content: "Travel Dashboard | BooyahGo" },
       {
         property: "og:description",
         content: "See bookings, spend, policy compliance and upcoming business trips at a glance.",

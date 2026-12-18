@@ -35,13 +35,13 @@ import { cn } from "@/lib/utils";
 export const Route = createFileRoute("/hotels/results")({
   head: () => ({
     meta: [
-      { title: "Dubai Hotels | TravGenie Corporate Travel" },
+      { title: "Dubai Hotels | BooyahGo Corporate Travel" },
       {
         name: "description",
         content:
           "Company-preferred Dubai hotels for 12–15 Nov 2026 with nightly corporate rates, policy badges and amenities.",
       },
-      { property: "og:title", content: "Dubai Hotels | TravGenie" },
+      { property: "og:title", content: "Dubai Hotels | BooyahGo" },
       {
         property: "og:description",
         content: "In-policy Dubai stays from USD 75 per night.",

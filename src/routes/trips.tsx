@@ -76,13 +76,13 @@ export const Route = createFileRoute("/trips")({
   }),
   head: () => ({
     meta: [
-      { title: "My Trips | TravGenie — Corporate Business Travel" },
+      { title: "My Trips | BooyahGo — Corporate Business Travel" },
       {
         name: "description",
         content:
           "Manage all your corporate business trips, flights, and hotel bookings in one place.",
       },
-      { property: "og:title", content: "My Trips | TravGenie" },
+      { property: "og:title", content: "My Trips | BooyahGo" },
       {
         property: "og:description",
         content: "Manage all your business trips in one place.",
@@ -1559,7 +1559,7 @@ function TripDetailsPage({
       document.title = previousTitle;
     };
 
-    document.title = `TravGenie-${trip.id}-${view === "flight" ? "E-Ticket" : "Hotel-Voucher"}`;
+    document.title = `BooyahGo-${trip.id}-${view === "flight" ? "E-Ticket" : "Hotel-Voucher"}`;
     document.body.classList.add("trip-voucher-printing");
     window.addEventListener("afterprint", cleanup, { once: true });
     window.print();
@@ -1977,7 +1977,7 @@ function FlightVoucher({
               className="size-16 shrink-0"
             />
             <p className="max-w-32 text-[9px] leading-tight text-secondary-foreground">
-              Scan QR Code to view / manage booking on TRAVGENIE.com
+              Scan QR Code to view / manage booking on BOOYAHGO.com
             </p>
           </div>
         </section>
@@ -2363,7 +2363,7 @@ function HotelVoucher({ trip }: { trip: TripItem }) {
               <li>Please present a valid ID at check-in.</li>
               <li>Room rates include taxes and service charges.</li>
               <li>Cancellation and amendments are as per hotel policy.</li>
-              <li>For changes or cancellations, please contact TravGenie support.</li>
+              <li>For changes or cancellations, please contact BooyahGo support.</li>
               <li>Hotel contact: +971 4 435 0000.</li>
             </ul>
           </div>
@@ -2397,7 +2397,7 @@ function HotelVoucher({ trip }: { trip: TripItem }) {
                   className="size-14 shrink-0"
                 />
                 <p className="max-w-24 text-[8px] leading-tight text-secondary-foreground">
-                  Scan QR Code to view / manage booking on TRAVGENIE.com
+                  Scan QR Code to view / manage booking on BOOYAHGO.com
                 </p>
               </div>
             </div>

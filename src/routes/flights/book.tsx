@@ -23,13 +23,13 @@ import {
 export const Route = createFileRoute("/flights/book")({
   head: () => ({
     meta: [
-      { title: "Flight Booking — Traveller Details | TravGenie" },
+      { title: "Flight Booking — Traveller Details | BooyahGo" },
       {
         name: "description",
         content:
           "Review your Oman Air Muscat–Dubai itinerary, enter traveller details and confirm the in-policy fare of USD 254.40.",
       },
-      { property: "og:title", content: "Flight Booking | TravGenie" },
+      { property: "og:title", content: "Flight Booking | BooyahGo" },
       {
         property: "og:description",
         content: "Confirm flight details and traveller information in four steps.",

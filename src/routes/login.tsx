@@ -30,13 +30,13 @@ export const Route = createFileRoute("/login")({
   }),
   head: () => ({
     meta: [
-      { title: "Sign in | TravGenie Corporate Travel" },
+      { title: "Sign in | BooyahGo Corporate Travel" },
       {
         name: "description",
         content:
-          "Sign in to TravGenie with your work email or employee number to book policy-compliant corporate flights and hotels.",
+          "Sign in to BooyahGo with your work email or employee number to book policy-compliant corporate flights and hotels.",
       },
-      { property: "og:title", content: "Sign in | TravGenie Corporate Travel" },
+      { property: "og:title", content: "Sign in | BooyahGo Corporate Travel" },
       {
         property: "og:description",
         content:
@@ -166,7 +166,7 @@ function LoginPage() {
               </ol>
 
               <h1 className="mt-6 font-display text-[26px] leading-tight text-ink [@media(max-height:700px)]:mt-4">
-                {otpSent ? "Check your inbox" : "Sign in to TravGenie"}
+                {otpSent ? "Check your inbox" : "Sign in to BooyahGo"}
               </h1>
               <p className="mt-1 text-[14px] text-secondary-foreground [@media(max-height:640px)]:hidden">
                 {otpSent
@@ -342,7 +342,7 @@ function LoginPage() {
               )}
 
               <p className="mt-4 text-[14px] text-secondary-foreground">
-                New to TravGenie? <button className={textLink}>Request access</button>
+                New to BooyahGo? <button className={textLink}>Request access</button>
               </p>
 
               <ul className="mt-4 flex flex-wrap gap-2 [@media(max-height:760px)]:hidden">
@@ -372,7 +372,7 @@ function LoginPage() {
         <p className="flex gap-4">
           <button className="hover:text-ink">Privacy</button>
           <button className="hover:text-ink">Terms</button>
-          <span>© 2026 TravGenie</span>
+          <span>© 2026 BooyahGo</span>
         </p>
       </footer>
     </div>

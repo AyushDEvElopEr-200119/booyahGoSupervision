@@ -35,7 +35,7 @@ import { cn } from "@/lib/utils";
 export const Route = createFileRoute("/notifications")({
   head: () => ({
     meta: [
-      { title: "Notifications | TravGenie — Corporate Business Travel" },
+      { title: "Notifications | BooyahGo — Corporate Business Travel" },
       {
         name: "description",
         content: "Stay updated on your flight schedules, approval requests, hotel confirmations, and corporate policy changes.",

@@ -22,13 +22,13 @@ import { cn } from "@/lib/utils";
 export const Route = createFileRoute("/flights/results")({
   head: () => ({
     meta: [
-      { title: "Muscat to Dubai Flights | TravGenie" },
+      { title: "Muscat to Dubai Flights | BooyahGo" },
       {
         name: "description",
         content:
           "Compare corporate flights from Muscat (MCT) to Dubai (DXB) on 12 Nov 2026 with fares, baggage and fare rules side by side.",
       },
-      { property: "og:title", content: "Muscat to Dubai Flights | TravGenie" },
+      { property: "og:title", content: "Muscat to Dubai Flights | BooyahGo" },
       {
         property: "og:description",
         content: "Direct MCT to DXB corporate fares from USD 196 per traveller.",

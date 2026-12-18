@@ -1,6 +1,6 @@
-# TravGenie — Corporate Business Travel
+# BooyahGo — Corporate Business Travel
 
-TravGenie is an enterprise corporate travel platform for booking policy-compliant flights and hotels with negotiated company fares, travel policy approvals, and spend tracking.
+BooyahGo is an enterprise corporate travel platform for booking policy-compliant flights and hotels with negotiated company fares, travel policy approvals, and spend tracking.
 
 ## Tech Stack
 

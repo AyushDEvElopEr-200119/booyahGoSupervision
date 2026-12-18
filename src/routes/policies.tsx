@@ -46,12 +46,12 @@ import { cn } from "@/lib/utils";
 export const Route = createFileRoute("/policies")({
   head: () => ({
     meta: [
-      { title: "Corporate Travel Policies | TravGenie" },
+      { title: "Corporate Travel Policies | BooyahGo" },
       {
         name: "description",
         content: "Guidelines for a compliant and cost-efficient corporate travel experience.",
       },
-      { property: "og:title", content: "Corporate Travel Policies | TravGenie" },
+      { property: "og:title", content: "Corporate Travel Policies | BooyahGo" },
       {
         property: "og:description",
         content: "Guidelines for a compliant and cost-efficient travel experience.",
@@ -245,7 +245,7 @@ export function PoliciesPage() {
       const element = document.createElement("a");
       const file = new Blob(
         [
-          `TRAVGENIE CORPORATE TRAVEL POLICY\nCompany: ${selectedCompany}\nEffective Date: 2026\nCompliance Threshold: 92%\n\n1. Flight Policy: Contracted partners, Lowest Logical Fare, economy default.\n2. Hotel Policy: 3-4 star preferred properties, USD 280/night cap.\n3. Class-wise Policy: Economy < 6h, Business > 8h with VP approval.\n4. Advance Booking: Bookings up to 30 days in advance.`,
+          `BOOYAHGO CORPORATE TRAVEL POLICY\nCompany: ${selectedCompany}\nEffective Date: 2026\nCompliance Threshold: 92%\n\n1. Flight Policy: Contracted partners, Lowest Logical Fare, economy default.\n2. Hotel Policy: 3-4 star preferred properties, USD 280/night cap.\n3. Class-wise Policy: Economy < 6h, Business > 8h with VP approval.\n4. Advance Booking: Bookings up to 30 days in advance.`,
         ],
         { type: "text/plain" },
       );
@@ -784,7 +784,7 @@ function PolicyChecker() {
 
 function ApprovalFlow() {
   const steps = [
-    { icon: Plane, title: "Traveller books", sub: "Search & select on TravGenie", time: "Instant" },
+    { icon: Plane, title: "Traveller books", sub: "Search & select on BooyahGo", time: "Instant" },
     { icon: ShieldCheck, title: "Policy engine check", sub: "Fare, cabin, lead time & hotel caps", time: "< 1 sec" },
     { icon: UserCheck, title: "Line manager", sub: "Only when a trigger is hit", time: "~4 hrs" },
     { icon: Wallet, title: "Finance review", sub: "Above cap by more than 15%", time: "~1 day" },

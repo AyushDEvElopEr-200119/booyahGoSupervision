@@ -29,13 +29,13 @@ import { hotels } from "@/data/travel";
 export const Route = createFileRoute("/hotels/book")({
   head: () => ({
     meta: [
-      { title: "Hotel Booking — Rove Downtown Dubai | TravGenie" },
+      { title: "Hotel Booking — Rove Downtown Dubai | BooyahGo" },
       {
         name: "description",
         content:
           "Confirm your Rove Downtown Dubai stay for 12–15 Nov 2026: room, traveller details, payment method and USD 282.90 total.",
       },
-      { property: "og:title", content: "Hotel Booking | TravGenie" },
+      { property: "og:title", content: "Hotel Booking | BooyahGo" },
       {
         property: "og:description",
         content: "Three nights in Downtown Dubai, within company travel policy.",

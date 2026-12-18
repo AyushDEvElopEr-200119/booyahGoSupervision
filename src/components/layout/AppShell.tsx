@@ -114,7 +114,7 @@ function Sidebar({
   return (
     <div className="flex h-full flex-col border-r border-border bg-card">
       <div className={cn("flex h-16 shrink-0 items-center border-b border-border", collapsed ? "justify-center px-2" : "px-5")}>
-        <Link to="/dashboard" search={{ variant: "A" }} onClick={onNavigate} aria-label="TravGenie home">
+        <Link to="/dashboard" search={{ variant: "A" }} onClick={onNavigate} aria-label="BooyahGo home">
           {collapsed ? (
             <span className="flex size-9 items-center justify-center rounded-lg bg-gradient-to-br from-brand to-lime-400 font-display text-[17px] text-white">
               B

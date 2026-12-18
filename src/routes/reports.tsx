@@ -48,13 +48,13 @@ import { cn } from "@/lib/utils";
 export const Route = createFileRoute("/reports")({
   head: () => ({
     meta: [
-      { title: "Reports & Analytics | TravGenie" },
+      { title: "Reports & Analytics | BooyahGo" },
       {
         name: "description",
         content:
           "Corporate travel reports: spend, bookings, policy compliance, savings, travellers and carbon emissions.",
       },
-      { property: "og:title", content: "Reports & Analytics | TravGenie" },
+      { property: "og:title", content: "Reports & Analytics | BooyahGo" },
       { property: "og:description", content: "Travel spend and compliance analytics for your organisation." },
     ],
   }),
@@ -295,7 +295,7 @@ function downloadCsv() {
   const blob = new Blob([[header, ...rows].join("\n")], { type: "text/csv" });
   const a = document.createElement("a");
   a.href = URL.createObjectURL(blob);
-  a.download = "TravGenie_Traveller_Report.csv";
+  a.download = "BooyahGo_Traveller_Report.csv";
   document.body.appendChild(a);
   a.click();
   a.remove();

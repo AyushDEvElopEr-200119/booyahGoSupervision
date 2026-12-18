@@ -170,7 +170,7 @@ export function LogoutConfirmationModal({
           Are you sure you want to log out?
         </h3>
         <p className="mt-2 text-[14px] leading-relaxed text-secondary-foreground">
-          You will be signed out from your Travgenie account.
+          You will be signed out from your BooyahGo account.
         </p>
 
         <div className="mt-7 flex items-center gap-2.5">

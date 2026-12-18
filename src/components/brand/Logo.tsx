@@ -8,7 +8,7 @@ type LogoProps = {
   className?: string;
 };
 
-/** Gold genie / lamp-smoke glyph that replaces the "E" in TRAVGENIE. */
+/** Gold genie / lamp-smoke glyph that replaces the "E" in BOOYAHGO. */
 export function GenieMark({
   className,
   style,
