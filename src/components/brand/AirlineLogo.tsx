@@ -8,7 +8,7 @@ const marks: Record<string, { fg: string; label: string }> = {
 
 /** Airline mark: typographic monogram on a neutral tile with a brand-colour rule. */
 export function AirlineLogo({ name, size = 48 }: { name: string; size?: number }) {
-  const mark = marks[name] ?? { fg: "#14213D", label: name.slice(0, 2) };
+  const mark = marks[name] ?? { fg: "#0B3A97", label: name.slice(0, 2) };
   return (
     <span
       className="relative flex shrink-0 items-center justify-center overflow-hidden rounded-2xl border border-border bg-surface font-extrabold tracking-tight"

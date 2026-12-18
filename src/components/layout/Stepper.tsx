@@ -15,7 +15,7 @@ export function Stepper({ steps, current = 1 }: { steps: string[]; current?: num
               <span
                 className={cn(
                   "flex size-8 items-center justify-center rounded-full border-2 text-[12.5px] font-bold transition-colors",
-                  active && "border-brand bg-brand text-white shadow-[0_0_0_4px_rgba(201,150,59,0.28)]",
+                  active && "border-brand bg-brand text-white shadow-[0_0_0_4px_rgba(26,176,236,0.28)]",
                   done && "border-lime-500 bg-lime-500 text-white",
                   !active && !done && "border-border bg-card text-muted-foreground",
                 )}

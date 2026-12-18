@@ -1677,7 +1677,7 @@ function FlightVoucher({
   return (
     <>
       <header className="flex items-center justify-between gap-3 border-b border-border px-4 py-2.5 sm:px-8">
-        <Logo width={205} />
+        <Logo width={150} />
       </header>
 
       <section className="relative flex min-h-[135px] items-center overflow-hidden bg-brand px-5 py-4 sm:min-h-[160px] sm:px-8">
@@ -1738,7 +1738,7 @@ function FlightVoucher({
           <TicketSectionHeading icon={<User className="size-4" />} title="Traveller Details" />
           <div className="mt-1 grid grid-cols-2 gap-px overflow-hidden rounded-md border border-border bg-surface sm:grid-cols-5">
             {[
-              ["Name", "Richard Robario"],
+              ["Name", "Ayush Robario"],
               ["Employee ID", "EMP001"],
               ["Department", "Management"],
               ["Company", "DCB Bank"],
@@ -1893,7 +1893,7 @@ function FlightVoucher({
               <tbody>
                 <tr className="border-t border-border text-ink">
                   <td className="px-2 py-1.5">1</td>
-                  <td className="px-2 py-1.5 font-semibold">Richard Robario</td>
+                  <td className="px-2 py-1.5 font-semibold">Ayush Robario</td>
                   <td className="px-2 py-1.5">Adult</td>
                   <td className="px-2 py-1.5">{firstSegment.ticketNumber ?? "Not provided"}</td>
                   <td className="px-2 py-1.5">
@@ -2019,7 +2019,7 @@ function FlightVoucher({
         </section>
 
         <footer className="flex items-center justify-between gap-2 bg-brand px-4 py-2.5 text-white">
-          <Logo width={175} tone="white" />
+          <Logo width={110} tone="white" />
           <p className="text-center text-[9px] text-white/85">Corporate Travel Made Simple</p>
         </footer>
       </div>
@@ -2116,7 +2116,7 @@ function HotelVoucher({ trip }: { trip: TripItem }) {
   return (
     <>
       <header className="flex items-center justify-between gap-3 border-b border-border px-4 py-3 sm:px-8">
-        <Logo width={190} />
+        <Logo width={140} />
         <div className="flex items-center gap-3">
           <div className="flex items-center gap-2 rounded-l-lg bg-brand px-3 py-2 text-white sm:px-5">
             <Hotel className="size-5 shrink-0" />
@@ -2171,7 +2171,7 @@ function HotelVoucher({ trip }: { trip: TripItem }) {
           <TicketSectionHeading icon={<User className="size-4" />} title="Guest Details" />
           <div className="mt-2 grid grid-cols-2 gap-px overflow-hidden rounded-lg border border-border bg-surface sm:grid-cols-5">
             {[
-              ["Guest Name", "Richard Robario"],
+              ["Guest Name", "Ayush Robario"],
               ["Employee ID", "EMP001"],
               ["Department", "Management"],
               ["Company", "DCB Bank"],
@@ -2441,7 +2441,7 @@ function HotelVoucher({ trip }: { trip: TripItem }) {
         </section>
 
         <footer className="flex flex-wrap items-center justify-between gap-3 border-t-2 border-brand bg-brand px-4 py-3 text-white sm:px-5">
-          <Logo width={190} tone="white" />
+          <Logo width={124} tone="white" />
           <p className="hidden text-center text-[10px] text-white/80 sm:block">
             Corporate Travel Made Simple
           </p>

@@ -44,13 +44,13 @@ export const Route = createFileRoute("/profile")({
 export function MyProfilePage() {
   // Profile state
   const [profile, setProfile] = useState({
-    initials: "RR",
-    name: "Richard",
+    initials: "AR",
+    name: "Ayush",
     empId: "EMP001",
     status: "Active",
     department: "Management",
     designation: "Admin",
-    email: "richard@dcbank.com",
+    email: "ayush@dcbank.com",
     phone: "+968 9123 4567",
     company: "DCB Bank",
   });

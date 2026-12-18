@@ -1,6 +1,6 @@
 import { cn } from "@/lib/utils";
-import travgenieLogo from "@/assets/travgenie-logo.png";
-import travgenieLogoWhite from "@/assets/travgenie-logo-white.png";
+import booyahgoLogo from "@/assets/booyahgo-logo.png";
+import booyahgoLogoWhite from "@/assets/booyahgo-logo-white.png";
 
 type LogoProps = {
   width?: number;
@@ -45,13 +45,9 @@ export function GenieMark({
 export function Logo({ width = 140, tone = "navy", className }: LogoProps) {
   return (
     <img
-      src={tone === "white" ? travgenieLogoWhite : travgenieLogo}
-      alt="TravGenie.com"
-      className={cn(
-        "inline-block h-auto max-w-full",
-        tone === "white" ? "mix-blend-screen" : "mix-blend-multiply",
-        className,
-      )}
+      src={tone === "white" ? booyahgoLogoWhite : booyahgoLogo}
+      alt="BooyahGo — Making every journey smooth"
+      className={cn("inline-block h-auto max-w-full", className)}
       style={{ width: `${width}px` }}
     />
   );

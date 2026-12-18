@@ -107,7 +107,7 @@ function LoginPage() {
       <div className="pointer-events-none absolute inset-0 bg-dots opacity-60 [mask-image:radial-gradient(ellipse_at_top,black,transparent_70%)]" />
 
       <header className="relative mx-auto flex w-full max-w-[1160px] shrink-0 items-center justify-between gap-4 px-5 py-3 sm:px-8">
-        <Logo width={136} />
+        <Logo width={128} />
         <label className="relative flex h-9 items-center gap-2 rounded-lg border border-border bg-card px-3 text-[13px] font-semibold transition-colors focus-within:outline-2 focus-within:outline-brand hover:border-brand-200">
           <Globe className="size-4 text-secondary-foreground" />
           <select aria-label="Language" className="cursor-pointer appearance-none bg-transparent pr-5 outline-none">
@@ -550,7 +550,7 @@ function OtpInput({ value, onChange }: { value: string[]; onChange: (next: strin
             e.preventDefault();
             fill(i, e.clipboardData.getData("text"));
           }}
-          className="h-14 w-full min-w-0 rounded-lg border border-border bg-card text-center text-xl font-semibold caret-transparent outline-none transition-shadow focus:border-brand focus:bg-card focus:shadow-[0_0_0_4px_rgba(201,150,59,0.28)]"
+          className="h-14 w-full min-w-0 rounded-lg border border-border bg-card text-center text-xl font-semibold caret-transparent outline-none transition-shadow focus:border-brand focus:bg-card focus:shadow-[0_0_0_4px_rgba(26,176,236,0.28)]"
         />
       ))}
     </div>

@@ -170,7 +170,7 @@ function FlightResultsPage() {
   const shown = flights.filter((f) => airlines.length === 0 || airlines.includes(f.airline));
 
   return (
-    <AppShell active="flights" service="flight" user={{ initials: "RR", name: "Richard" }}>
+    <AppShell active="flights" service="flight" user={{ initials: "AR", name: "Ayush" }}>
       <section className="relative overflow-hidden rounded-[18px] bg-brand p-6 text-white sm:p-8">
         <div className="pointer-events-none absolute inset-0 bg-grid [mask-image:linear-gradient(to_left,black,transparent_70%)]" />
         <div className="relative flex flex-wrap items-center gap-x-8 gap-y-5">

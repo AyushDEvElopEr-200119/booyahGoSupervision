@@ -116,11 +116,11 @@ function Sidebar({
       <div className={cn("flex h-16 shrink-0 items-center border-b border-border", collapsed ? "justify-center px-2" : "px-5")}>
         <Link to="/dashboard" search={{ variant: "A" }} onClick={onNavigate} aria-label="TravGenie home">
           {collapsed ? (
-            <span className="flex size-9 items-center justify-center rounded-lg bg-brand font-display text-[17px] text-lime-300">
-              T
+            <span className="flex size-9 items-center justify-center rounded-lg bg-gradient-to-br from-brand to-lime-400 font-display text-[17px] text-white">
+              B
             </span>
           ) : (
-            <Logo width={122} />
+            <Logo width={112} />
           )}
         </Link>
       </div>
@@ -258,7 +258,7 @@ function TopBar({
         </nav>
 
         <div className="ml-auto flex shrink-0 items-center gap-1.5">
-          <label className="hidden h-9 w-[280px] items-center gap-2 rounded-lg border border-border bg-surface px-3 transition-[border-color,box-shadow,background-color] focus-within:border-brand focus-within:bg-card focus-within:shadow-[0_0_0_4px_rgba(201,150,59,0.28)] md:flex">
+          <label className="hidden h-9 w-[280px] items-center gap-2 rounded-lg border border-border bg-surface px-3 transition-[border-color,box-shadow,background-color] focus-within:border-brand focus-within:bg-card focus-within:shadow-[0_0_0_4px_rgba(26,176,236,0.28)] md:flex">
             <Search className="size-4 shrink-0 text-muted-foreground" />
             <input
               aria-label="Search trips, bookings, travellers"

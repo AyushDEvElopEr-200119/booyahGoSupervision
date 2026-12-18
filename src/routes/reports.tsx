@@ -63,11 +63,11 @@ export const Route = createFileRoute("/reports")({
 
 /* ------------------------------------------------------------------ data */
 
-const INK = "#14213D";
-const COBALT = "#C9963B";
-const LIME = "#E0B865";
-const GRID = "#ECEBE6";
-const TICK = "#8F8B82";
+const INK = "#0B3A97";
+const COBALT = "#1AB0EC";
+const LIME = "#5FCAF5";
+const GRID = "#E9EEF6";
+const TICK = "#8590A6";
 
 type Period = "30d" | "qtd" | "ytd";
 
@@ -125,7 +125,7 @@ const departments = [
 ];
 
 const topTravellers = [
-  { name: "Richard Robario", initials: "RR", dept: "Management", trips: 9, spend: 4820, compliance: 100 },
+  { name: "Ayush Robario", initials: "AR", dept: "Management", trips: 9, spend: 4820, compliance: 100 },
   { name: "John Mathew", initials: "JM", dept: "Sales", trips: 7, spend: 3960, compliance: 86 },
   { name: "Sara Khan", initials: "SK", dept: "Sales", trips: 6, spend: 2710, compliance: 83 },
   { name: "Ravi Menon", initials: "RM", dept: "Engineering", trips: 5, spend: 1980, compliance: 100 },
@@ -157,7 +157,7 @@ const leadTime = [
 const violations = [
   { reason: "Fare above sector cap", count: 3, color: "#E2483D" },
   { reason: "Booked < 7 days ahead", count: 2, color: "#E07B0C" },
-  { reason: "Cabin class exception", count: 1, color: "#C9963B" },
+  { reason: "Cabin class exception", count: 1, color: "#1AB0EC" },
 ];
 
 const insights = [

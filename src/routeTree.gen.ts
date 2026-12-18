@@ -10,6 +10,7 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AdminRouteRouteImport } from './routes/admin/route'
 import { Route as AllNotificationsRouteImport } from './routes/all-notifications'
 import { Route as ApprovalsRouteImport } from './routes/approvals'
 import { Route as DashboardRouteImport } from './routes/dashboard'
@@ -22,16 +23,42 @@ import { Route as ProfileRouteImport } from './routes/profile'
 import { Route as ReportsRouteImport } from './routes/reports'
 import { Route as TravelPoliciesRouteImport } from './routes/travel-policies'
 import { Route as TripsRouteImport } from './routes/trips'
+import { Route as AdminIndexRouteImport } from './routes/admin/index'
+import { Route as AdminAmendmentsRouteImport } from './routes/admin/amendments'
+import { Route as AdminBookingsRouteImport } from './routes/admin/bookings'
+import { Route as AdminCancellationsRouteImport } from './routes/admin/cancellations'
+import { Route as AdminCustomersRouteImport } from './routes/admin/customers'
+import { Route as AdminDiscountsRouteImport } from './routes/admin/discounts'
+import { Route as AdminHealthRouteImport } from './routes/admin/health'
+import { Route as AdminItineraryBuilderRouteImport } from './routes/admin/itinerary-builder'
+import { Route as AdminLogsRouteImport } from './routes/admin/logs'
+import { Route as AdminMarkupsRouteImport } from './routes/admin/markups'
+import { Route as AdminReportsRouteImport } from './routes/admin/reports'
+import { Route as AdminRewardsRouteImport } from './routes/admin/rewards'
+import { Route as AdminSettingsRouteImport } from './routes/admin/settings'
+import { Route as AdminSuppliersRouteImport } from './routes/admin/suppliers'
+import { Route as AdminUsersRouteImport } from './routes/admin/users'
 import { Route as FlightsIndexRouteImport } from './routes/flights/index'
 import { Route as FlightsBookRouteImport } from './routes/flights/book'
 import { Route as FlightsResultsRouteImport } from './routes/flights/results'
 import { Route as HotelsIndexRouteImport } from './routes/hotels/index'
 import { Route as HotelsBookRouteImport } from './routes/hotels/book'
 import { Route as HotelsResultsRouteImport } from './routes/hotels/results'
+import { Route as AdminApiHubIndexRouteImport } from './routes/admin/api-hub/index'
+import { Route as AdminApiHubActivitiesRouteImport } from './routes/admin/api-hub/activities'
+import { Route as AdminApiHubHotelsRouteImport } from './routes/admin/api-hub/hotels'
+import { Route as AdminInventoryIndexRouteImport } from './routes/admin/inventory/index'
+import { Route as AdminInventoryActivitiesRouteImport } from './routes/admin/inventory/activities'
+import { Route as AdminInventoryHotelsRouteImport } from './routes/admin/inventory/hotels'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminRouteRoute = AdminRouteRouteImport.update({
+  id: '/admin',
+  path: '/admin',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AllNotificationsRoute = AllNotificationsRouteImport.update({
@@ -94,6 +121,81 @@ const TripsRoute = TripsRouteImport.update({
   path: '/trips',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AdminIndexRoute = AdminIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => AdminRouteRoute,
+} as any)
+const AdminAmendmentsRoute = AdminAmendmentsRouteImport.update({
+  id: '/amendments',
+  path: '/amendments',
+  getParentRoute: () => AdminRouteRoute,
+} as any)
+const AdminBookingsRoute = AdminBookingsRouteImport.update({
+  id: '/bookings',
+  path: '/bookings',
+  getParentRoute: () => AdminRouteRoute,
+} as any)
+const AdminCancellationsRoute = AdminCancellationsRouteImport.update({
+  id: '/cancellations',
+  path: '/cancellations',
+  getParentRoute: () => AdminRouteRoute,
+} as any)
+const AdminCustomersRoute = AdminCustomersRouteImport.update({
+  id: '/customers',
+  path: '/customers',
+  getParentRoute: () => AdminRouteRoute,
+} as any)
+const AdminDiscountsRoute = AdminDiscountsRouteImport.update({
+  id: '/discounts',
+  path: '/discounts',
+  getParentRoute: () => AdminRouteRoute,
+} as any)
+const AdminHealthRoute = AdminHealthRouteImport.update({
+  id: '/health',
+  path: '/health',
+  getParentRoute: () => AdminRouteRoute,
+} as any)
+const AdminItineraryBuilderRoute = AdminItineraryBuilderRouteImport.update({
+  id: '/itinerary-builder',
+  path: '/itinerary-builder',
+  getParentRoute: () => AdminRouteRoute,
+} as any)
+const AdminLogsRoute = AdminLogsRouteImport.update({
+  id: '/logs',
+  path: '/logs',
+  getParentRoute: () => AdminRouteRoute,
+} as any)
+const AdminMarkupsRoute = AdminMarkupsRouteImport.update({
+  id: '/markups',
+  path: '/markups',
+  getParentRoute: () => AdminRouteRoute,
+} as any)
+const AdminReportsRoute = AdminReportsRouteImport.update({
+  id: '/reports',
+  path: '/reports',
+  getParentRoute: () => AdminRouteRoute,
+} as any)
+const AdminRewardsRoute = AdminRewardsRouteImport.update({
+  id: '/rewards',
+  path: '/rewards',
+  getParentRoute: () => AdminRouteRoute,
+} as any)
+const AdminSettingsRoute = AdminSettingsRouteImport.update({
+  id: '/settings',
+  path: '/settings',
+  getParentRoute: () => AdminRouteRoute,
+} as any)
+const AdminSuppliersRoute = AdminSuppliersRouteImport.update({
+  id: '/suppliers',
+  path: '/suppliers',
+  getParentRoute: () => AdminRouteRoute,
+} as any)
+const AdminUsersRoute = AdminUsersRouteImport.update({
+  id: '/users',
+  path: '/users',
+  getParentRoute: () => AdminRouteRoute,
+} as any)
 const FlightsIndexRoute = FlightsIndexRouteImport.update({
   id: '/flights/',
   path: '/flights/',
@@ -124,9 +226,41 @@ const HotelsResultsRoute = HotelsResultsRouteImport.update({
   path: '/hotels/results',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AdminApiHubIndexRoute = AdminApiHubIndexRouteImport.update({
+  id: '/api-hub/',
+  path: '/api-hub/',
+  getParentRoute: () => AdminRouteRoute,
+} as any)
+const AdminApiHubActivitiesRoute = AdminApiHubActivitiesRouteImport.update({
+  id: '/api-hub/activities',
+  path: '/api-hub/activities',
+  getParentRoute: () => AdminRouteRoute,
+} as any)
+const AdminApiHubHotelsRoute = AdminApiHubHotelsRouteImport.update({
+  id: '/api-hub/hotels',
+  path: '/api-hub/hotels',
+  getParentRoute: () => AdminRouteRoute,
+} as any)
+const AdminInventoryIndexRoute = AdminInventoryIndexRouteImport.update({
+  id: '/inventory/',
+  path: '/inventory/',
+  getParentRoute: () => AdminRouteRoute,
+} as any)
+const AdminInventoryActivitiesRoute =
+  AdminInventoryActivitiesRouteImport.update({
+    id: '/inventory/activities',
+    path: '/inventory/activities',
+    getParentRoute: () => AdminRouteRoute,
+  } as any)
+const AdminInventoryHotelsRoute = AdminInventoryHotelsRouteImport.update({
+  id: '/inventory/hotels',
+  path: '/inventory/hotels',
+  getParentRoute: () => AdminRouteRoute,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/admin': typeof AdminRouteRouteWithChildren
   '/all-notifications': typeof AllNotificationsRoute
   '/approvals': typeof ApprovalsRoute
   '/dashboard': typeof DashboardRoute
@@ -139,12 +273,33 @@ export interface FileRoutesByFullPath {
   '/reports': typeof ReportsRoute
   '/travel-policies': typeof TravelPoliciesRoute
   '/trips': typeof TripsRoute
+  '/admin/amendments': typeof AdminAmendmentsRoute
+  '/admin/bookings': typeof AdminBookingsRoute
+  '/admin/cancellations': typeof AdminCancellationsRoute
+  '/admin/customers': typeof AdminCustomersRoute
+  '/admin/discounts': typeof AdminDiscountsRoute
+  '/admin/health': typeof AdminHealthRoute
+  '/admin/itinerary-builder': typeof AdminItineraryBuilderRoute
+  '/admin/logs': typeof AdminLogsRoute
+  '/admin/markups': typeof AdminMarkupsRoute
+  '/admin/reports': typeof AdminReportsRoute
+  '/admin/rewards': typeof AdminRewardsRoute
+  '/admin/settings': typeof AdminSettingsRoute
+  '/admin/suppliers': typeof AdminSuppliersRoute
+  '/admin/users': typeof AdminUsersRoute
   '/flights/book': typeof FlightsBookRoute
   '/flights/results': typeof FlightsResultsRoute
   '/hotels/book': typeof HotelsBookRoute
   '/hotels/results': typeof HotelsResultsRoute
+  '/admin/': typeof AdminIndexRoute
   '/flights/': typeof FlightsIndexRoute
   '/hotels/': typeof HotelsIndexRoute
+  '/admin/api-hub/activities': typeof AdminApiHubActivitiesRoute
+  '/admin/api-hub/hotels': typeof AdminApiHubHotelsRoute
+  '/admin/inventory/activities': typeof AdminInventoryActivitiesRoute
+  '/admin/inventory/hotels': typeof AdminInventoryHotelsRoute
+  '/admin/api-hub/': typeof AdminApiHubIndexRoute
+  '/admin/inventory/': typeof AdminInventoryIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -160,16 +315,38 @@ export interface FileRoutesByTo {
   '/reports': typeof ReportsRoute
   '/travel-policies': typeof TravelPoliciesRoute
   '/trips': typeof TripsRoute
+  '/admin/amendments': typeof AdminAmendmentsRoute
+  '/admin/bookings': typeof AdminBookingsRoute
+  '/admin/cancellations': typeof AdminCancellationsRoute
+  '/admin/customers': typeof AdminCustomersRoute
+  '/admin/discounts': typeof AdminDiscountsRoute
+  '/admin/health': typeof AdminHealthRoute
+  '/admin/itinerary-builder': typeof AdminItineraryBuilderRoute
+  '/admin/logs': typeof AdminLogsRoute
+  '/admin/markups': typeof AdminMarkupsRoute
+  '/admin/reports': typeof AdminReportsRoute
+  '/admin/rewards': typeof AdminRewardsRoute
+  '/admin/settings': typeof AdminSettingsRoute
+  '/admin/suppliers': typeof AdminSuppliersRoute
+  '/admin/users': typeof AdminUsersRoute
   '/flights/book': typeof FlightsBookRoute
   '/flights/results': typeof FlightsResultsRoute
   '/hotels/book': typeof HotelsBookRoute
   '/hotels/results': typeof HotelsResultsRoute
+  '/admin': typeof AdminIndexRoute
   '/flights': typeof FlightsIndexRoute
   '/hotels': typeof HotelsIndexRoute
+  '/admin/api-hub/activities': typeof AdminApiHubActivitiesRoute
+  '/admin/api-hub/hotels': typeof AdminApiHubHotelsRoute
+  '/admin/inventory/activities': typeof AdminInventoryActivitiesRoute
+  '/admin/inventory/hotels': typeof AdminInventoryHotelsRoute
+  '/admin/api-hub': typeof AdminApiHubIndexRoute
+  '/admin/inventory': typeof AdminInventoryIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/admin': typeof AdminRouteRouteWithChildren
   '/all-notifications': typeof AllNotificationsRoute
   '/approvals': typeof ApprovalsRoute
   '/dashboard': typeof DashboardRoute
@@ -182,17 +359,39 @@ export interface FileRoutesById {
   '/reports': typeof ReportsRoute
   '/travel-policies': typeof TravelPoliciesRoute
   '/trips': typeof TripsRoute
+  '/admin/amendments': typeof AdminAmendmentsRoute
+  '/admin/bookings': typeof AdminBookingsRoute
+  '/admin/cancellations': typeof AdminCancellationsRoute
+  '/admin/customers': typeof AdminCustomersRoute
+  '/admin/discounts': typeof AdminDiscountsRoute
+  '/admin/health': typeof AdminHealthRoute
+  '/admin/itinerary-builder': typeof AdminItineraryBuilderRoute
+  '/admin/logs': typeof AdminLogsRoute
+  '/admin/markups': typeof AdminMarkupsRoute
+  '/admin/reports': typeof AdminReportsRoute
+  '/admin/rewards': typeof AdminRewardsRoute
+  '/admin/settings': typeof AdminSettingsRoute
+  '/admin/suppliers': typeof AdminSuppliersRoute
+  '/admin/users': typeof AdminUsersRoute
   '/flights/book': typeof FlightsBookRoute
   '/flights/results': typeof FlightsResultsRoute
   '/hotels/book': typeof HotelsBookRoute
   '/hotels/results': typeof HotelsResultsRoute
+  '/admin/': typeof AdminIndexRoute
   '/flights/': typeof FlightsIndexRoute
   '/hotels/': typeof HotelsIndexRoute
+  '/admin/api-hub/activities': typeof AdminApiHubActivitiesRoute
+  '/admin/api-hub/hotels': typeof AdminApiHubHotelsRoute
+  '/admin/inventory/activities': typeof AdminInventoryActivitiesRoute
+  '/admin/inventory/hotels': typeof AdminInventoryHotelsRoute
+  '/admin/api-hub/': typeof AdminApiHubIndexRoute
+  '/admin/inventory/': typeof AdminInventoryIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/admin'
     | '/all-notifications'
     | '/approvals'
     | '/dashboard'
@@ -205,12 +404,33 @@ export interface FileRouteTypes {
     | '/reports'
     | '/travel-policies'
     | '/trips'
+    | '/admin/amendments'
+    | '/admin/bookings'
+    | '/admin/cancellations'
+    | '/admin/customers'
+    | '/admin/discounts'
+    | '/admin/health'
+    | '/admin/itinerary-builder'
+    | '/admin/logs'
+    | '/admin/markups'
+    | '/admin/reports'
+    | '/admin/rewards'
+    | '/admin/settings'
+    | '/admin/suppliers'
+    | '/admin/users'
     | '/flights/book'
     | '/flights/results'
     | '/hotels/book'
     | '/hotels/results'
+    | '/admin/'
     | '/flights/'
     | '/hotels/'
+    | '/admin/api-hub/activities'
+    | '/admin/api-hub/hotels'
+    | '/admin/inventory/activities'
+    | '/admin/inventory/hotels'
+    | '/admin/api-hub/'
+    | '/admin/inventory/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -226,15 +446,37 @@ export interface FileRouteTypes {
     | '/reports'
     | '/travel-policies'
     | '/trips'
+    | '/admin/amendments'
+    | '/admin/bookings'
+    | '/admin/cancellations'
+    | '/admin/customers'
+    | '/admin/discounts'
+    | '/admin/health'
+    | '/admin/itinerary-builder'
+    | '/admin/logs'
+    | '/admin/markups'
+    | '/admin/reports'
+    | '/admin/rewards'
+    | '/admin/settings'
+    | '/admin/suppliers'
+    | '/admin/users'
     | '/flights/book'
     | '/flights/results'
     | '/hotels/book'
     | '/hotels/results'
+    | '/admin'
     | '/flights'
     | '/hotels'
+    | '/admin/api-hub/activities'
+    | '/admin/api-hub/hotels'
+    | '/admin/inventory/activities'
+    | '/admin/inventory/hotels'
+    | '/admin/api-hub'
+    | '/admin/inventory'
   id:
     | '__root__'
     | '/'
+    | '/admin'
     | '/all-notifications'
     | '/approvals'
     | '/dashboard'
@@ -247,16 +489,38 @@ export interface FileRouteTypes {
     | '/reports'
     | '/travel-policies'
     | '/trips'
+    | '/admin/amendments'
+    | '/admin/bookings'
+    | '/admin/cancellations'
+    | '/admin/customers'
+    | '/admin/discounts'
+    | '/admin/health'
+    | '/admin/itinerary-builder'
+    | '/admin/logs'
+    | '/admin/markups'
+    | '/admin/reports'
+    | '/admin/rewards'
+    | '/admin/settings'
+    | '/admin/suppliers'
+    | '/admin/users'
     | '/flights/book'
     | '/flights/results'
     | '/hotels/book'
     | '/hotels/results'
+    | '/admin/'
     | '/flights/'
     | '/hotels/'
+    | '/admin/api-hub/activities'
+    | '/admin/api-hub/hotels'
+    | '/admin/inventory/activities'
+    | '/admin/inventory/hotels'
+    | '/admin/api-hub/'
+    | '/admin/inventory/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AdminRouteRoute: typeof AdminRouteRouteWithChildren
   AllNotificationsRoute: typeof AllNotificationsRoute
   ApprovalsRoute: typeof ApprovalsRoute
   DashboardRoute: typeof DashboardRoute
@@ -284,6 +548,13 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin': {
+      id: '/admin'
+      path: '/admin'
+      fullPath: '/admin'
+      preLoaderRoute: typeof AdminRouteRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/all-notifications': {
@@ -370,6 +641,111 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TripsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/admin/': {
+      id: '/admin/'
+      path: '/'
+      fullPath: '/admin/'
+      preLoaderRoute: typeof AdminIndexRouteImport
+      parentRoute: typeof AdminRouteRoute
+    }
+    '/admin/amendments': {
+      id: '/admin/amendments'
+      path: '/amendments'
+      fullPath: '/admin/amendments'
+      preLoaderRoute: typeof AdminAmendmentsRouteImport
+      parentRoute: typeof AdminRouteRoute
+    }
+    '/admin/bookings': {
+      id: '/admin/bookings'
+      path: '/bookings'
+      fullPath: '/admin/bookings'
+      preLoaderRoute: typeof AdminBookingsRouteImport
+      parentRoute: typeof AdminRouteRoute
+    }
+    '/admin/cancellations': {
+      id: '/admin/cancellations'
+      path: '/cancellations'
+      fullPath: '/admin/cancellations'
+      preLoaderRoute: typeof AdminCancellationsRouteImport
+      parentRoute: typeof AdminRouteRoute
+    }
+    '/admin/customers': {
+      id: '/admin/customers'
+      path: '/customers'
+      fullPath: '/admin/customers'
+      preLoaderRoute: typeof AdminCustomersRouteImport
+      parentRoute: typeof AdminRouteRoute
+    }
+    '/admin/discounts': {
+      id: '/admin/discounts'
+      path: '/discounts'
+      fullPath: '/admin/discounts'
+      preLoaderRoute: typeof AdminDiscountsRouteImport
+      parentRoute: typeof AdminRouteRoute
+    }
+    '/admin/health': {
+      id: '/admin/health'
+      path: '/health'
+      fullPath: '/admin/health'
+      preLoaderRoute: typeof AdminHealthRouteImport
+      parentRoute: typeof AdminRouteRoute
+    }
+    '/admin/itinerary-builder': {
+      id: '/admin/itinerary-builder'
+      path: '/itinerary-builder'
+      fullPath: '/admin/itinerary-builder'
+      preLoaderRoute: typeof AdminItineraryBuilderRouteImport
+      parentRoute: typeof AdminRouteRoute
+    }
+    '/admin/logs': {
+      id: '/admin/logs'
+      path: '/logs'
+      fullPath: '/admin/logs'
+      preLoaderRoute: typeof AdminLogsRouteImport
+      parentRoute: typeof AdminRouteRoute
+    }
+    '/admin/markups': {
+      id: '/admin/markups'
+      path: '/markups'
+      fullPath: '/admin/markups'
+      preLoaderRoute: typeof AdminMarkupsRouteImport
+      parentRoute: typeof AdminRouteRoute
+    }
+    '/admin/reports': {
+      id: '/admin/reports'
+      path: '/reports'
+      fullPath: '/admin/reports'
+      preLoaderRoute: typeof AdminReportsRouteImport
+      parentRoute: typeof AdminRouteRoute
+    }
+    '/admin/rewards': {
+      id: '/admin/rewards'
+      path: '/rewards'
+      fullPath: '/admin/rewards'
+      preLoaderRoute: typeof AdminRewardsRouteImport
+      parentRoute: typeof AdminRouteRoute
+    }
+    '/admin/settings': {
+      id: '/admin/settings'
+      path: '/settings'
+      fullPath: '/admin/settings'
+      preLoaderRoute: typeof AdminSettingsRouteImport
+      parentRoute: typeof AdminRouteRoute
+    }
+    '/admin/suppliers': {
+      id: '/admin/suppliers'
+      path: '/suppliers'
+      fullPath: '/admin/suppliers'
+      preLoaderRoute: typeof AdminSuppliersRouteImport
+      parentRoute: typeof AdminRouteRoute
+    }
+    '/admin/users': {
+      id: '/admin/users'
+      path: '/users'
+      fullPath: '/admin/users'
+      preLoaderRoute: typeof AdminUsersRouteImport
+      parentRoute: typeof AdminRouteRoute
+    }
     '/flights/': {
       id: '/flights/'
       path: '/flights'
@@ -412,11 +788,106 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof HotelsResultsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/admin/api-hub/': {
+      id: '/admin/api-hub/'
+      path: '/api-hub'
+      fullPath: '/admin/api-hub/'
+      preLoaderRoute: typeof AdminApiHubIndexRouteImport
+      parentRoute: typeof AdminRouteRoute
+    }
+    '/admin/api-hub/activities': {
+      id: '/admin/api-hub/activities'
+      path: '/api-hub/activities'
+      fullPath: '/admin/api-hub/activities'
+      preLoaderRoute: typeof AdminApiHubActivitiesRouteImport
+      parentRoute: typeof AdminRouteRoute
+    }
+    '/admin/api-hub/hotels': {
+      id: '/admin/api-hub/hotels'
+      path: '/api-hub/hotels'
+      fullPath: '/admin/api-hub/hotels'
+      preLoaderRoute: typeof AdminApiHubHotelsRouteImport
+      parentRoute: typeof AdminRouteRoute
+    }
+    '/admin/inventory/': {
+      id: '/admin/inventory/'
+      path: '/inventory'
+      fullPath: '/admin/inventory/'
+      preLoaderRoute: typeof AdminInventoryIndexRouteImport
+      parentRoute: typeof AdminRouteRoute
+    }
+    '/admin/inventory/activities': {
+      id: '/admin/inventory/activities'
+      path: '/inventory/activities'
+      fullPath: '/admin/inventory/activities'
+      preLoaderRoute: typeof AdminInventoryActivitiesRouteImport
+      parentRoute: typeof AdminRouteRoute
+    }
+    '/admin/inventory/hotels': {
+      id: '/admin/inventory/hotels'
+      path: '/inventory/hotels'
+      fullPath: '/admin/inventory/hotels'
+      preLoaderRoute: typeof AdminInventoryHotelsRouteImport
+      parentRoute: typeof AdminRouteRoute
+    }
   }
 }
 
+interface AdminRouteRouteChildren {
+  AdminAmendmentsRoute: typeof AdminAmendmentsRoute
+  AdminBookingsRoute: typeof AdminBookingsRoute
+  AdminCancellationsRoute: typeof AdminCancellationsRoute
+  AdminCustomersRoute: typeof AdminCustomersRoute
+  AdminDiscountsRoute: typeof AdminDiscountsRoute
+  AdminHealthRoute: typeof AdminHealthRoute
+  AdminItineraryBuilderRoute: typeof AdminItineraryBuilderRoute
+  AdminLogsRoute: typeof AdminLogsRoute
+  AdminMarkupsRoute: typeof AdminMarkupsRoute
+  AdminReportsRoute: typeof AdminReportsRoute
+  AdminRewardsRoute: typeof AdminRewardsRoute
+  AdminSettingsRoute: typeof AdminSettingsRoute
+  AdminSuppliersRoute: typeof AdminSuppliersRoute
+  AdminUsersRoute: typeof AdminUsersRoute
+  AdminIndexRoute: typeof AdminIndexRoute
+  AdminApiHubActivitiesRoute: typeof AdminApiHubActivitiesRoute
+  AdminApiHubHotelsRoute: typeof AdminApiHubHotelsRoute
+  AdminInventoryActivitiesRoute: typeof AdminInventoryActivitiesRoute
+  AdminInventoryHotelsRoute: typeof AdminInventoryHotelsRoute
+  AdminApiHubIndexRoute: typeof AdminApiHubIndexRoute
+  AdminInventoryIndexRoute: typeof AdminInventoryIndexRoute
+}
+
+const AdminRouteRouteChildren: AdminRouteRouteChildren = {
+  AdminAmendmentsRoute: AdminAmendmentsRoute,
+  AdminBookingsRoute: AdminBookingsRoute,
+  AdminCancellationsRoute: AdminCancellationsRoute,
+  AdminCustomersRoute: AdminCustomersRoute,
+  AdminDiscountsRoute: AdminDiscountsRoute,
+  AdminHealthRoute: AdminHealthRoute,
+  AdminItineraryBuilderRoute: AdminItineraryBuilderRoute,
+  AdminLogsRoute: AdminLogsRoute,
+  AdminMarkupsRoute: AdminMarkupsRoute,
+  AdminReportsRoute: AdminReportsRoute,
+  AdminRewardsRoute: AdminRewardsRoute,
+  AdminSettingsRoute: AdminSettingsRoute,
+  AdminSuppliersRoute: AdminSuppliersRoute,
+  AdminUsersRoute: AdminUsersRoute,
+  AdminIndexRoute: AdminIndexRoute,
+  AdminApiHubActivitiesRoute: AdminApiHubActivitiesRoute,
+  AdminApiHubHotelsRoute: AdminApiHubHotelsRoute,
+  AdminInventoryActivitiesRoute: AdminInventoryActivitiesRoute,
+  AdminInventoryHotelsRoute: AdminInventoryHotelsRoute,
+  AdminApiHubIndexRoute: AdminApiHubIndexRoute,
+  AdminInventoryIndexRoute: AdminInventoryIndexRoute,
+}
+
+const AdminRouteRouteWithChildren = AdminRouteRoute._addFileChildren(
+  AdminRouteRouteChildren,
+)
+
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AdminRouteRoute: AdminRouteRouteWithChildren,
   AllNotificationsRoute: AllNotificationsRoute,
   ApprovalsRoute: ApprovalsRoute,
   DashboardRoute: DashboardRoute,

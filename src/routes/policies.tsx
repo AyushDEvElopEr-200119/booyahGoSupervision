@@ -692,7 +692,7 @@ function Slider({
         step={step}
         value={value}
         onChange={(e) => onChange(Number(e.target.value))}
-        className="w-full accent-[#14213D]"
+        className="w-full accent-[#0B3A97]"
       />
     </label>
   );

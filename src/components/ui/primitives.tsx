@@ -108,7 +108,7 @@ export function TextInput({
       className={cn(
         "flex h-12 items-center gap-3 rounded-lg border bg-card px-4 transition-[box-shadow,border-color] duration-150",
         invalid ? "border-destructive" : "border-border",
-        "focus-within:border-brand focus-within:shadow-[0_0_0_4px_rgba(201,150,59,0.28)]",
+        "focus-within:border-brand focus-within:shadow-[0_0_0_4px_rgba(26,176,236,0.28)]",
         className,
       )}
     >
@@ -146,7 +146,7 @@ export function Field({
 }
 
 const fieldBase =
-  "h-12 w-full rounded-lg border bg-card px-3.5 text-[15px] font-medium outline-none transition-[box-shadow,border-color,background-color] duration-150 focus:border-brand focus:bg-card focus:shadow-[0_0_0_4px_rgba(201,150,59,0.28)]";
+  "h-12 w-full rounded-lg border bg-card px-3.5 text-[15px] font-medium outline-none transition-[box-shadow,border-color,background-color] duration-150 focus:border-brand focus:bg-card focus:shadow-[0_0_0_4px_rgba(26,176,236,0.28)]";
 
 export function FormInput({
   invalid,

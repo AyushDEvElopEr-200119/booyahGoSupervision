@@ -90,11 +90,11 @@ export const Route = createFileRoute("/dashboard")({
 const kpiIcons = { plane: Plane, building: Building2, coins: Coins, hourglass: Hourglass };
 const updateIcons = { tag: Tag, doc: FileText, building: Building2 };
 
-const INK = "#14213D";
-const COBALT = "#C9963B";
-const LIME = "#E0B865";
-const GRID = "#ECEBE6";
-const TICK = "#8F8B82";
+const INK = "#0B3A97";
+const COBALT = "#1AB0EC";
+const LIME = "#5FCAF5";
+const GRID = "#E9EEF6";
+const TICK = "#8590A6";
 
 const usd = (n: number) => `USD ${n.toLocaleString()}`;
 
@@ -219,7 +219,7 @@ function Greeting() {
   return (
     <div className="flex flex-wrap items-end justify-between gap-4 fade-up">
       <div>
-        <h1 className="font-display text-[24px] leading-tight text-ink sm:text-[26px]">Good evening, Richard</h1>
+        <h1 className="font-display text-[24px] leading-tight text-ink sm:text-[26px]">Good evening, Ayush</h1>
         <p className="mt-1 text-[14px] text-secondary-foreground">
           Here's your travel overview for DCB Bank · Tue, 12 Nov 2026
         </p>

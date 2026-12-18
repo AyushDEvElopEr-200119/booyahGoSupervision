@@ -67,7 +67,7 @@ function HotelSearchPage() {
   return (
     <SearchShell
       tab="hotel"
-      user={{ initials: "RR", name: "Richard" }}
+      user={{ initials: "AR", name: "Ayush" }}
       image={hotelRoom}
       kicker="Corporate rates"
       headline="Book a hotel"

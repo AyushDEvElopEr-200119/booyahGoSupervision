@@ -1,7 +1,7 @@
 import { useState, useRef, useEffect } from "react";
 import { createPortal } from "react-dom";
 import { Link, useNavigate } from "@tanstack/react-router";
-import { ChevronDown, User, LogOut, X } from "lucide-react";
+import { ChevronDown, User, LogOut, ShieldCheck, X } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 interface UserProfileMenuProps {
@@ -16,10 +16,10 @@ interface UserProfileMenuProps {
 
 export function UserProfileMenu({
   user = {
-    initials: "RR",
-    name: "Richard",
+    initials: "AR",
+    name: "Ayush",
     empId: "EMP001",
-    email: "richard@dcbank.com",
+    email: "ayush@dcbank.com",
   },
   className,
 }: UserProfileMenuProps) {
@@ -76,7 +76,7 @@ export function UserProfileMenu({
               <p className="mt-0.5 text-[11.5px] font-semibold tracking-wider text-lime-500">
                 {user.empId || "EMP001"}
               </p>
-              <p className="mt-0.5 truncate text-[11.5px] text-secondary-foreground">{user.email || "richard@dcbank.com"}</p>
+              <p className="mt-0.5 truncate text-[11.5px] text-secondary-foreground">{user.email || "ayush@dcbank.com"}</p>
             </div>
           </div>
 
@@ -90,6 +90,16 @@ export function UserProfileMenu({
                 <User className="size-4" />
               </span>
               <span>My Profile</span>
+            </Link>
+            <Link
+              to={"/admin" as any}
+              onClick={() => setIsOpen(false)}
+              className="group flex w-full items-center gap-3 rounded-lg px-3 py-2.5 text-[14px] font-semibold text-ink transition-colors hover:bg-surface"
+            >
+              <span className="flex size-8 items-center justify-center rounded-xl bg-muted">
+                <ShieldCheck className="size-4" />
+              </span>
+              <span>Admin Portal</span>
             </Link>
             <button
               onClick={() => {

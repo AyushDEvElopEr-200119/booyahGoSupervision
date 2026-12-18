@@ -102,7 +102,7 @@ function LegRow({
 function FlightBookPage() {
   const [form, setForm] = useState({
     title: "Mr",
-    first: "Richard",
+    first: "Ayush",
     last: "Robario",
     dob: "12 Mar 1980",
     nationality: "India",
@@ -125,7 +125,7 @@ function FlightBookPage() {
   };
 
   return (
-    <AppShell active="flights" service="flight" user={{ initials: "RR", name: "Richard" }}>
+    <AppShell active="flights" service="flight" user={{ initials: "AR", name: "Ayush" }}>
       <PageHeader eyebrow="Flight Booking" title={<>Muscat <em className="text-brand">to</em> Dubai</>} />
       <div className="pb-6">
         <Stepper

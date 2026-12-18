@@ -137,7 +137,7 @@ function HotelResultsPage() {
   const [tab, setTab] = useState("all");
 
   return (
-    <AppShell active="hotels" service="hotel" user={{ initials: "RR", name: "Richard" }}>
+    <AppShell active="hotels" service="hotel" user={{ initials: "AR", name: "Ayush" }}>
       <section className="relative overflow-hidden rounded-[18px] bg-brand p-6 text-white sm:p-8">
         <div className="pointer-events-none absolute inset-0 bg-grid [mask-image:linear-gradient(to_left,black,transparent_70%)]" />
         <div className="relative flex flex-wrap items-center gap-x-8 gap-y-5">
